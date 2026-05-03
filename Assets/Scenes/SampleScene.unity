@@ -1386,6 +1386,16 @@ MonoBehaviour:
   logic: {fileID: 0}
   birdisalive: 1
   birdfly: {fileID: 1721909637}
+  birdSkins:
+  - {fileID: -844498706646001609, guid: 3453ffc3fe0794a46ba0b8693f481fd0, type: 3}
+  - {fileID: 6272654829276218001, guid: 1e7feb0deacf8a24eaaacc4ef19445e2, type: 3}
+  - {fileID: 4684780119605339360, guid: 0f58684fde7640547a23a61b30fd2a62, type: 3}
+  - {fileID: 4458982379710097207, guid: ee7ee47e171383b42b2fcb0246825b66, type: 3}
+  birdScales:
+  - {x: 1, y: 1, z: 0}
+  - {x: 0.6, y: 0.6, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: 0.6, y: 0.6, z: 0}
 --- !u!212 &1721909635
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1430,12 +1440,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: 21300000, guid: ee4af2bebf5bd144fa2e7ac15c7e6e65, type: 3}
+  m_Sprite: {fileID: -844498706646001609, guid: 3453ffc3fe0794a46ba0b8693f481fd0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.32, y: 1.54}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1

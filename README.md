@@ -7,6 +7,7 @@
 - 🎮 **Smooth Physics-Based Gameplay**: Uses Unity's physics engine for realistic movement.
 - 🔄 **Endless Scrolling Environment**: Pipes continuously generate as you progress.
 - 🏆 **Score System**: Tracks the number of pipes successfully passed.
+- 🐦 **Character Selection**: Choose from various bird skins to customize your gameplay!
 - 💥 **Collision Detection**: The game ends when the bird collides with pipes or the ground.
 - 🎵 **Background Music & Sound Effects**: Enhances the gaming experience.
 - 🚀 **Optimized Performance**: Runs efficiently on different hardware.
@@ -59,7 +60,6 @@ cd FlappyBird
 ## Future Enhancements
 🚧 **Planned Updates:**
 - Adding different difficulty levels.
-- Implementing various bird skins.
 - Integrating a global leaderboard.
 - Introducing power-ups and special abilities.
 

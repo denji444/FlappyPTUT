@@ -11,4 +11,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/BirdSelectScene.unity
+    guid: c4ece1935f35f2e4da52a0394305a52f
   m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

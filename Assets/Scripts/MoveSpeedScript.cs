@@ -38,6 +38,20 @@ public class MoveSpeedScript : MonoBehaviour
     public LogicScript logic;
     private int lastScore = 0; // Track the last score to detect changes
 
+    void Start()
+    {
+        // Find the LogicScript automatically to prevent NullReferenceException
+        GameObject logicObj = GameObject.FindGameObjectWithTag("Logic");
+        if (logicObj != null) 
+        {
+            logic = logicObj.GetComponent<LogicScript>();
+        }
+        else
+        {
+             Debug.LogError("Logic tag not found in scene! Make sure your LogicManager has the 'Logic' tag.");
+        }
+    }
+
     void Update()
     {
         // Move the object to the left

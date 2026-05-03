@@ -7,7 +7,7 @@ public class PipeScript : MonoBehaviour
     public GameObject pipe;
     public float spawnrate = 2;
     public float timer = 0;
-    public float height = 10;
+    public float height = 8;
     public LogicScript logic;
     // Start is called before the first frame update
     void Start()
