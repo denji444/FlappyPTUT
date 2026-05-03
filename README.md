@@ -66,8 +66,7 @@ cd FlappyBird
 ## Contributing
 Feel free to fork the repository, make enhancements, and submit a pull request.
 
-## Contact
-📧 Email: wasifsohail66@gmail.com
+
 
 ## Credits
 Developed by **Wasif Sohail**.
